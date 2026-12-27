@@ -1,0 +1,6 @@
+{
+  "name": "Galle Fort Heritage",
+  "description": "A cinematic heritage showcase of Galle Fort, Sri Lanka featuring authentic photography, architectural storytelling, and bilingual English and Sinhala content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
